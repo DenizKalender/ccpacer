@@ -1,0 +1,16 @@
+{
+  "description": "Offers /ccpacer:setup once after install. Silent once set up. Never reads usage.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/ccpacer.py\" hook-session-start",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

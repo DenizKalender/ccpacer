@@ -1,0 +1,13 @@
+# Local config and state (never commit)
+config.local.*
+state/
+reports/
+*.log
+.env
+.claude/settings.local.json
+__pycache__/
+.DS_Store
+
+# Private working notes, kept locally only
+CLAUDE.md
+PLAN.md

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ccpacer",
+  "description": "ccpacer: use your weekly Claude limit before it resets.",
+  "owner": {
+    "name": "Deniz Kalender"
+  },
+  "plugins": [
+    {
+      "name": "ccpacer",
+      "description": "Reminders to use your weekly Claude limit before it resets.",
+      "source": "./plugins/ccpacer",
+      "category": "productivity"
+    }
+  ]
+}

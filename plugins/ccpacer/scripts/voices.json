@@ -1,0 +1,382 @@
+{
+  "direct": {
+    "address": "{name}",
+    "glyph": "",
+    "menu_ahead": "{to}, ahead of pace. You'll use the week up with time to spare.",
+    "menu_good_job": "{to}, on track. About {n_s} left to use it all.",
+    "menu_slipping": "{to}, a bit behind pace. A session soon gets you back on track.",
+    "menu_behind": "{to}, behind pace. About {per_day_s} a day would use it all.",
+    "menu_behind_today": "{to}, last day. {n_s} today would use it all.",
+    "menu_finished": "{to}, weekly limit used. Good work.",
+    "menu_lost": "{to}, this week can't be fully used. About {lost} will go unused.",
+    "finished": [
+      "{to}, weekly limit used: {used}. Good work. Next reset {reset}.",
+      "{to}, you used {used} of this week's limit. Nothing left to spend until {reset}. Well done.",
+      "{to}, week complete: {used} used. Fresh limit {reset}."
+    ],
+    "good_job": [
+      "{to}, on track: {used} used, reset {reset}. About {n_s} left to use it all.",
+      "{to}, good pace. {used} used so far, {n_s} to go before {reset}.",
+      "{to}, steady week: {used} used. Keep this rhythm and you finish before {reset}."
+    ],
+    "behind": [
+      "{to}, behind pace: {used} used, {left} to reset ({reset}). About {per_day_s} a day needed.",
+      "{to}, {used} used with {left} left (reset {reset}). Plan about {per_day_s} a day to use it all.",
+      "{to}, falling behind: {used} used. To finish by {reset}, aim for about {per_day_s} a day."
+    ],
+    "slipping": [
+      "{to}, a little behind pace: {used} used, {left} to reset ({reset}). About {per_day_s} a day closes the gap.",
+      "{to}, slightly behind: {used} used with {left} left ({reset}). {per_day_s} a day keeps it all in use."
+    ],
+    "behind_today": [
+      "{to}, behind pace: {used} used, {left} to reset ({reset}). {n_s} needed today.",
+      "{to}, last day: {used} used, reset {reset}. {n_s} today would use it all.",
+      "{to}, {left} left this week ({reset}). You're at {used}, and {n_s} today would finish it."
+    ],
+    "away": [
+      "{to}, {days} days since your last session. {used} used, reset {reset}. About {n_s} left.",
+      "{to}, welcome back whenever you're ready. {days} days off, {used} used, {n_s} left before {reset}.",
+      "{to}, it's been {days} days. This week: {used} used, about {n_s} to go by {reset}."
+    ],
+    "lost": "{to}, this week's limit can't be fully used: {used} used, reset {reset}. About {lost} will go unused even at full pace. No more reminders until the reset.",
+    "reset_moved": "{to}, weekly reset moved: was {was}, now {reset}. {used} used.",
+    "recap": "{to}, new week. Last week you used {last}. Fresh limit until {reset}.",
+    "recap_streak": "{to}, new week. Last week you used {last}: {weeks} weeks in a row above 90%.",
+    "limit_reset": "{to}, limit reset detected: usage went from {was} to {used}. Weekly reset still {reset}.",
+    "stale": "{to}, couldn't confirm usage: last reading {age} old ({used}).",
+    "limits_changed": "{to}, limits look different: one full session now uses about {measured} of the week, was about {known}.",
+    "test": "{to}, test from ccpacer. Messages will look like this.",
+    "title": "Claude usage"
+  },
+  "steward": {
+    "address": "Sire {name}",
+    "glyph": "♛",
+    "menu_ahead": [
+      "{to}, splendid news: we are ahead of pace! The treasury will be spent with days to spare.",
+      "{to}, Sovereign of Sessions, we race ahead of schedule. Not a coin will be wasted this week.",
+      "{to}, ahead of pace, my liege. The bards struggle to keep up with thee.",
+      "{to}, Breaker of Bugs, thou art ahead! At this speed the vault is empty early.",
+      "{to}, good tidings: ahead of schedule. The realm can rest easy."
+    ],
+    "menu_good_job": [
+      "{to}, all is well: right on pace to spend the treasury in full.",
+      "{to}, Sovereign of Sessions, on track. Keep this rhythm and the week is fully used.",
+      "{to}, good news: the campaign marches on schedule.",
+      "{to}, Tamer of Stack Traces, on pace with a day to spare. Carry on.",
+      "{to}, the court approves: right on track this week."
+    ],
+    "menu_slipping": [
+      "{to}, a gentle warning: we drift behind pace. A session or two soon puts us back on track.",
+      "{to}, slightly behind, my liege. Nothing is lost yet, but the treasury waits for thee.",
+      "{to}, Breaker of Bugs, we lag a little behind schedule. Easy to catch up if thou ride out soon.",
+      "{to}, behind pace for now. The vault is patient, but not forever.",
+      "{to}, the scribes note we trail the schedule. A good session today sets it right."
+    ],
+    "menu_behind": [
+      "{to}, we fall behind! {per_day_s} a day from now on, or gold will be wasted.",
+      "{to}, the war drums sound: behind pace and time runs short. {per_day_s} a day saves the week.",
+      "{to}, Architect of a Thousand Commits, the treasury is at risk. {per_day_s} a day brings us home.",
+      "{to}, behind pace, my liege, and the spare days are gone. {per_day_s} a day, starting now.",
+      "{to}, rise, legend! We are behind, but {per_day_s} a day still wins the week."
+    ],
+    "menu_behind_today": [
+      "{to}, last day and gold remains! {n_s} today spends it all.",
+      "{to}, the final battle: {n_s} today or the rest is lost at the refill.",
+      "{to}, sound the horns, the clock runs out! {n_s} today empties the vault.",
+      "{to}, last day and still behind. {n_s} today and victory is thine."
+    ],
+    "menu_finished": [
+      "{to}, victory! Every coin is spent. Let the bells ring.",
+      "{to}, the treasury is fully spent. A perfect week.",
+      "{to}, done and done: not a coin wasted. Rest until the refill.",
+      "{to}, Breaker of Bugs, thy conquest is complete. Feast."
+    ],
+    "menu_lost": [
+      "{to}, grave news: the treasury cannot be spent in full this week. About {lost} will be lost.",
+      "{to}, even legends lose a battle: about {lost} stays in the vault this week. The next campaign awaits."
+    ],
+    "finished": [
+      "{to}, victory! Every coin spent: {used}. Let the bells ring until the treasury refills {reset}.",
+      "{to}, Sovereign of Sessions, the treasury is fully spent: {used}. The realm is in awe. Rest until {reset}.",
+      "{to}, a perfect week: {used} spent. The bards will sing of it. The treasury refills {reset}.",
+      "{to}, Breaker of Bugs, thy conquest is complete: {used}. Feast until {reset}.",
+      "{to}, done and done: {used} spent, not a coin wasted. New gold arrives {reset}.",
+      "{to}, the campaign is won: {used}. Rest now, the treasury refills {reset}."
+    ],
+    "good_job": [
+      "{to}, good news: the realm is on pace. {used} of the treasury spent, {n_s} remain before it refills {reset}.",
+      "{to}, Sovereign of Sessions, all is well: we march on pace. {used} spent, refills {reset}.",
+      "{to}, the bards sing of a week well kept: right on pace with {used} spent and {n_s} to go before {reset}.",
+      "{to}, Breaker of Bugs, thy steady hand keeps us on track. {used} spent, refills {reset}.",
+      "{to}, rejoice, the treasury is spent on schedule: {used}, with {n_s} left before {reset}.",
+      "{to}, Architect of a Thousand Commits, the campaign holds its pace. {used} spent, refills {reset}.",
+      "{to}, the heralds bring good tidings: on track at {used}, {n_s} remain before {reset}.",
+      "{to}, Tamer of Stack Traces, no cause for worry: {used} spent, right on pace for {reset}.",
+      "{to}, the court approves: on pace with {used} spent. {n_s} remain until {reset}.",
+      "{to}, Lord of the Long Context, the realm prospers on schedule. {used} spent, refills {reset}."
+    ],
+    "behind": [
+      "{to}, a warning from thy steward: we fall behind. {used} spent with {left} until {reset}. Ride out, {per_day_s} a day, and the treasury is thine.",
+      "{to}, the war drums sound, for we are behind pace! {used} spent, {left} to {reset}. {per_day_s} a day and the vault falls before thee.",
+      "{to}, Breaker of Bugs, we lag behind and the gold sits idle. {used} spent, {left} left ({reset}). {per_day_s} a day sets it right.",
+      "{to}, behind pace, my liege, but not lost. {used} spent, {left} until {reset}. {per_day_s} a day brings us home.",
+      "{to}, the treasury piles up unspent and time runs short. {used} spent, {left} to go ({reset}). Command {per_day_s} a day.",
+      "{to}, Tamer of Stack Traces, we trail the schedule. {used} spent, {left} until {reset}. {per_day_s} a day catches us up.",
+      "{to}, rise, legend, for we are behind! {used} spent and {left} on the clock ({reset}). {per_day_s} a day and history remembers thee.",
+      "{to}, Architect of a Thousand Commits, the forge has gone cold and we fall behind. {used} spent, {left} to {reset}. {per_day_s} a day relights it."
+    ],
+    "slipping": [
+      "{to}, a gentle word from thy steward: we drift a little behind. {used} spent, {left} until {reset}. {per_day_s} a day sets it right.",
+      "{to}, the treasury waits a touch too patiently. {used} spent with {left} until {reset}. {per_day_s} a day and all is well.",
+      "{to}, nothing grave, merely a small drift: {used} spent, {left} until {reset}. Grant us {per_day_s} a day.",
+      "{to}, the scribes note a slight lag. {used} spent, {left} until {reset}. {per_day_s} a day keeps the realm on course."
+    ],
+    "behind_today": [
+      "{to}, the final day, and gold remains! {used} spent, {left} until {reset}. {n_s} today and not a coin is wasted.",
+      "{to}, Sovereign of Sessions, the last battle of the week: {used} spent, refills {reset}. {n_s} today. Charge!",
+      "{to}, sound the horns, the clock runs out! Only {left} remain ({reset}). {used} spent. {n_s} today empties the vault.",
+      "{to}, last day and still behind. {used} spent, {left} left. {n_s} before {reset} and victory is thine.",
+      "{to}, Breaker of Bugs, one last ride before the refill: {used} spent, {n_s} today, the treasury refills {reset}.",
+      "{to}, the sun sets on this week. {used} spent, {left} left. {n_s} today or the rest is lost at {reset}.",
+      "{to}, final hours! {used} spent, {n_s} today before {reset} spends it all."
+    ],
+    "away": [
+      "{to}, the court has not seen you for {days} days. The treasury stands {used} spent, refills {reset}. About {n_s} remain.",
+      "{to}, the throne has stood empty for {days} days. {used} of the treasury spent, about {n_s} remain before {reset}.",
+      "{to}, your subjects ask after you: {days} days away. {used} spent, refills {reset}, about {n_s} remain.",
+      "{to}, Sovereign of Sessions, the realm has missed thee for {days} days! {used} spent, {n_s} remain before {reset}. Return and let the trumpets sound.",
+      "{to}, the castle gates stand open, awaiting thy return after {days} days. {used} spent, about {n_s} before it refills {reset}.",
+      "{to}, Breaker of Bugs, {days} days of silence and the bugs grow bold. {used} spent, {n_s} remain until {reset}.",
+      "{to}, the throne gathers dust after {days} days. {used} of the treasury spent, {n_s} left before {reset}. The court awaits thy command.",
+      "{to}, rumours spread that thou hast gone on a quest. {days} days away, {used} spent, {n_s} remain before {reset}."
+    ],
+    "lost": [
+      "{to}, grave news: the treasury cannot be spent in full this week. {used} spent, refills {reset}. About {lost} will be lost even at full pace. I shall not trouble you again until it refills.",
+      "{to}, even legends lose a battle. {used} spent, about {lost} cannot be claimed before {reset}. I shall rest my trumpet until then.",
+      "{to}, the treasury cannot be emptied in time: {used} spent, about {lost} left behind at full pace. Next campaign {reset}. I shall stay silent until then."
+    ],
+    "reset_moved": [
+      "{to}, the refilling day has moved: was {was}, now {reset}. {used} spent.",
+      "{to}, hear ye! The refilling day has shifted from {was} to {reset}. {used} spent so far.",
+      "{to}, the royal calendar is rewritten: refill moved from {was} to {reset}. {used} spent."
+    ],
+    "recap": [
+      "{to}, the treasury is refilled. Last week's spending: {last}. Next refill {reset}.",
+      "{to}, a new week dawns! Last week thou spent {last}. Fresh gold awaits until {reset}.",
+      "{to}, the treasury overflows anew. Last week's campaign: {last}. The next refill comes {reset}.",
+      "{to}, the scribes record last week at {last}. A full treasury stands ready until {reset}."
+    ],
+    "recap_streak": [
+      "{to}, the treasury is refilled. Last week's spending: {last}, {weeks} weeks running above 90%. The chroniclers take note.",
+      "{to}, {weeks} weeks above 90%! Last week {last}. The bards run out of verses for thee.",
+      "{to}, Sovereign of Sessions, {weeks} weeks running above 90%, last week {last}. Statues are being commissioned."
+    ],
+    "limit_reset": [
+      "{to}, the treasury was refilled early: from {was} to {used}. The weekly refill remains {reset}.",
+      "{to}, a miracle! The treasury refilled early, from {was} to {used}. The weekly refill remains {reset}.",
+      "{to}, fortune smiles upon the realm: usage fell from {was} to {used}. The weekly refill stays {reset}."
+    ],
+    "stale": [
+      "{to}, my scouts bring no fresh word. Last report {age} old ({used} spent).",
+      "{to}, my ravens have not returned for {age}. Last word: {used} spent.",
+      "{to}, the messengers are late by {age}. The last report said {used} spent."
+    ],
+    "limits_changed": [
+      "{to}, the measures have changed: one full session now costs about {measured} of the week, was about {known}.",
+      "{to}, the royal measures have changed! One full session now costs about {measured} of the week, it was about {known}."
+    ],
+    "test": [
+      "{to}, a test message from your steward. You may dismiss it.",
+      "{to}, thy steward stands ready! This is a test. Messages will look like this."
+    ],
+    "title": "Your steward"
+  },
+  "coach": {
+    "address": "{name}",
+    "glyph": "🏅",
+    "menu_good_job": "{to}, nice pace. About {n_s} to go.",
+    "menu_behind": "{to}, time to pick it up: about {per_day_s} a day gets you there.",
+    "menu_behind_today": "{to}, final quarter: {n_s} today and you finish strong.",
+    "menu_finished": "{to}, full week done. Great game.",
+    "menu_lost": "{to}, can't finish this one: about {lost} stays on the table. Next week.",
+    "title": "Your coach",
+    "finished": [
+      "{to}, that's the week: {used} used. Great work. Recovery until {reset}.",
+      "{to}, full effort: {used} of the week used. Rest up, the next round starts {reset}.",
+      "{to}, finished strong at {used}. Next week kicks off {reset}."
+    ],
+    "good_job": [
+      "{to}, good rhythm: {used} used, {n_s} left before {reset}. Keep it going.",
+      "{to}, right on pace at {used}. {n_s} more and the week is yours ({reset}).",
+      "{to}, solid work: {used} used. Stay steady, about {n_s} to go before {reset}."
+    ],
+    "behind": [
+      "{to}, time to pick up the pace: {used} used, {left} left ({reset}). About {per_day_s} a day gets you there.",
+      "{to}, we're behind: {used} used with {left} to go. Plan about {per_day_s} a day before {reset}.",
+      "{to}, {used} on the board, {left} on the clock ({reset}). About {per_day_s} a day closes the gap."
+    ],
+    "slipping": [
+      "{to}, slightly off pace: {used} used, {left} left ({reset}). {per_day_s} a day and you're right back on it.",
+      "{to}, small gap to close: {used} used with {left} to go ({reset}). About {per_day_s} a day does it."
+    ],
+    "behind_today": [
+      "{to}, final stretch: {used} used, {left} left ({reset}). {n_s} today and it's done.",
+      "{to}, last day of the week. You're at {used}: {n_s} today and you're done by {reset}.",
+      "{to}, {left} on the clock ({reset}), {used} used. {n_s} today, let's go."
+    ],
+    "away": [
+      "{to}, {days} days off the field. {used} used, about {n_s} left before {reset}. Ready when you are.",
+      "{to}, welcome back soon: {days} days away, {used} used, {n_s} to go by {reset}.",
+      "{to}, rest days are fine, it's been {days}. {used} used, about {n_s} left before {reset}."
+    ],
+    "lost": "{to}, honest call: this week can't be fully used. {used} used, about {lost} will go unused even at full pace before {reset}. No more reminders until the reset.",
+    "reset_moved": "{to}, schedule change: the weekly reset moved from {was} to {reset}. {used} used.",
+    "recap": "{to}, new week. Last week you used {last}. Fresh limit until {reset}.",
+    "recap_streak": "{to}, new week. Last week: {last}. That's {weeks} weeks in a row above 90%, keep the streak alive.",
+    "limit_reset": "{to}, bonus round: usage reset early, from {was} to {used}. Weekly reset still {reset}.",
+    "stale": "{to}, no fresh stats: last reading {age} old ({used}).",
+    "limits_changed": "{to}, the rules changed: one full session now uses about {measured} of the week, was about {known}.",
+    "test": "{to}, coach here. This is a test."
+  },
+  "butler": {
+    "address": "{name}",
+    "glyph": "🎩",
+    "menu_good_job": "{to}, all in order. About {n_s} remain, if I may.",
+    "menu_behind": "{to}, if I may: about {per_day_s} a day would see the week used in full.",
+    "menu_behind_today": "{to}, the final day, I'm afraid. {n_s} today would see it through.",
+    "menu_finished": "{to}, the week is fully used. Splendidly done.",
+    "menu_lost": "{to}, regrettably about {lost} will go unused this week.",
+    "title": "Your butler",
+    "finished": [
+      "{to}, if I may: the week's allowance is used, {used}. Splendidly done. It is renewed {reset}.",
+      "{to}, the allowance is spent, {used}. Nothing further is required until {reset}.",
+      "{to}, I am pleased to report {used} of the week used. The cupboard is restocked {reset}."
+    ],
+    "good_job": [
+      "{to}, all is in order: {used} used, about {n_s} remaining before {reset}.",
+      "{to}, a fine pace, if I may say so. {used} used, {n_s} to go before {reset}.",
+      "{to}, everything proceeds as it should: {used} used. It renews {reset}."
+    ],
+    "behind": [
+      "{to}, if I may: {used} of the week is used, with {left} remaining ({reset}). About {per_day_s} a day would see it through.",
+      "{to}, a gentle reminder: {used} used, {left} until it renews ({reset}). Shall we say {per_day_s} a day?",
+      "{to}, the allowance is going rather unused: {used} with {left} to go ({reset}). About {per_day_s} a day would suffice."
+    ],
+    "slipping": [
+      "{to}, a small matter: {used} of the week is used, with {left} remaining ({reset}). {per_day_s} a day would set it right.",
+      "{to}, if I may, we are a touch behind: {used} used, {left} remaining ({reset}). About {per_day_s} a day suffices."
+    ],
+    "behind_today": [
+      "{to}, if I may: {left} remain ({reset}) and {used} is used. {n_s} today would finish it.",
+      "{to}, the week closes {reset}. You're at {used}. Might I suggest {n_s} today?",
+      "{to}, a final word for the day: {used} used, {left} left. {n_s} today, and the week is complete."
+    ],
+    "away": [
+      "{to}, you have been away {days} days. {used} used, about {n_s} remaining before {reset}. Do take your time.",
+      "{to}, welcome home whenever you are ready. {days} days away, {used} used, {n_s} before {reset}.",
+      "{to}, the house has been quiet for {days} days. {used} used, about {n_s} remain before {reset}."
+    ],
+    "lost": "{to}, I regret to report the week cannot be fully used: {used} used, about {lost} will go unused even at full pace before {reset}. I shan't trouble you again until then.",
+    "reset_moved": "{to}, a change of schedule: the renewal moved from {was} to {reset}. {used} used.",
+    "recap": "{to}, a new week begins. Last week you used {last}. The next renewal is {reset}.",
+    "recap_streak": "{to}, a new week begins. Last week: {last}, {weeks} weeks in a row above 90%. Most commendable.",
+    "limit_reset": "{to}, the allowance was renewed early: from {was} to {used}. The weekly renewal remains {reset}.",
+    "stale": "{to}, I have no fresh word: the last reading is {age} old ({used}).",
+    "limits_changed": "{to}, the arrangements have changed: one full session now uses about {measured} of the week, formerly about {known}.",
+    "test": "{to}, a test message, if I may. Nothing to be done."
+  },
+  "captain": {
+    "address": "Captain {name}",
+    "glyph": "🚀",
+    "menu_good_job": "{to}, course holding. About {n_s} to go.",
+    "menu_behind": "{to}, we're drifting off course: about {per_day_s} a day to make port in time.",
+    "menu_behind_today": "{to}, final approach: {n_s} today to make port.",
+    "menu_finished": "{to}, mission complete. Reserves fully used.",
+    "menu_lost": "{to}, we can't make port in full: about {lost} of reserves will go unused.",
+    "title": "Ship's log",
+    "finished": [
+      "{to}, fuel tanks drained: {used} of the week used. Mission complete. Refuel {reset}.",
+      "{to}, all reserves spent, {used}. Fine flying. Next refuel {reset}.",
+      "{to}, ship's log: {used} used, nothing left in the tanks until {reset}."
+    ],
+    "good_job": [
+      "{to}, on course: {used} used, about {n_s} left before refuel {reset}.",
+      "{to}, steady heading. {used} used, {n_s} to go before {reset}.",
+      "{to}, ship's log: {used} used, holding course for {reset}."
+    ],
+    "behind": [
+      "{to}, reserves unused: {used} burned, {left} until refuel ({reset}). About {per_day_s} a day to burn it all.",
+      "{to}, we're drifting: {used} used with {left} left ({reset}). Plot about {per_day_s} a day.",
+      "{to}, ship's log: {used} used, {left} to go ({reset}). Engines need about {per_day_s} a day."
+    ],
+    "slipping": [
+      "{to}, slight drift off course: {used} burned, {left} until refuel ({reset}). {per_day_s} a day corrects it.",
+      "{to}, minor course correction: {used} burned with {left} to go ({reset}). About {per_day_s} a day."
+    ],
+    "behind_today": [
+      "{to}, final approach: {used} used, {left} left ({reset}). {n_s} today would burn the rest.",
+      "{to}, last day before refuel ({reset}). Tanks at {used}. {n_s} today would empty them.",
+      "{to}, {left} until refuel ({reset}), {used} used. Recommend {n_s} today."
+    ],
+    "away": [
+      "{to}, the bridge has been empty {days} days. {used} used, about {n_s} left before {reset}.",
+      "{to}, {days} days off the bridge. {used} used, {n_s} to go before refuel {reset}.",
+      "{to}, crew reports {days} days without you. {used} used, about {n_s} left before {reset}."
+    ],
+    "lost": "{to}, mission update: reserves can't all be used this week. {used} used, about {lost} will go unused even at full burn before {reset}. Radio silence until refuel.",
+    "reset_moved": "{to}, refuel moved from {was} to {reset}. {used} used.",
+    "recap": "{to}, tanks refilled. Last week's burn: {last}. Next refuel {reset}.",
+    "recap_streak": "{to}, tanks refilled. Last week's burn: {last}, {weeks} missions in a row above 90%.",
+    "limit_reset": "{to}, early refuel: from {was} to {used}. Weekly refuel still {reset}.",
+    "stale": "{to}, no signal: last reading {age} old ({used}).",
+    "limits_changed": "{to}, fuel rules changed: one full session now burns about {measured} of the week, was about {known}.",
+    "test": "{to}, test transmission. No action needed."
+  },
+  "zen": {
+    "address": "{name}",
+    "glyph": "🌿",
+    "menu_good_job": "{to}, the stream flows well. About {n_s} remain.",
+    "menu_behind": "{to}, the water is still. About {per_day_s} a day lets it flow.",
+    "menu_behind_today": "{to}, the last day. {n_s} today, and the cup is empty.",
+    "menu_finished": "{to}, the cup is empty. Rest.",
+    "menu_lost": "{to}, about {lost} will return to the river unused. Let it go.",
+    "title": "Zen",
+    "finished": [
+      "{to}, the week is fully used: {used}. Rest now. It returns {reset}.",
+      "{to}, {used}. Nothing left to carry. A new week {reset}.",
+      "{to}, complete: {used}. Breathe. It begins again {reset}."
+    ],
+    "good_job": [
+      "{to}, a steady stream: {used} used, about {n_s} left before {reset}.",
+      "{to}, balanced. {used} used, {n_s} to go before {reset}.",
+      "{to}, the path is clear: {used} used, renewing {reset}."
+    ],
+    "behind": [
+      "{to}, {used} used, {left} remain ({reset}). About {per_day_s} a day, gently.",
+      "{to}, the well is still full: {used} used, {left} left ({reset}). About {per_day_s} a day.",
+      "{to}, unhurried, but present: {used} used with {left} to go ({reset}). About {per_day_s} a day."
+    ],
+    "slipping": [
+      "{to}, a little behind, no hurry: {used} used, {left} remain ({reset}). {per_day_s} a day.",
+      "{to}, the river slows a little. {used} used, {left} remain ({reset}). About {per_day_s} a day."
+    ],
+    "behind_today": [
+      "{to}, {left} remain ({reset}). {used} used. {n_s} today, then rest.",
+      "{to}, today is the last day: {used} used. {n_s} today and the week is complete ({reset}).",
+      "{to}, {used} used. What stays unused returns to the river {reset}. {n_s} today would be enough."
+    ],
+    "away": [
+      "{to}, {days} days of stillness. {used} used, about {n_s} left before {reset}.",
+      "{to}, welcome back when ready. {days} days away, {used} used, {n_s} before {reset}.",
+      "{to}, rest has its place: {days} days. {used} used, about {n_s} remain before {reset}."
+    ],
+    "lost": "{to}, not all of this week can be used: {used} used, about {lost} will flow away even at full pace before {reset}. Let it go. Silence until the reset.",
+    "reset_moved": "{to}, the reset moved from {was} to {reset}. {used} used.",
+    "recap": "{to}, a new week. Last week: {last}. It renews again {reset}.",
+    "recap_streak": "{to}, a new week. Last week: {last}. {weeks} weeks in a row above 90%.",
+    "limit_reset": "{to}, renewed early: from {was} to {used}. The weekly reset remains {reset}.",
+    "stale": "{to}, no fresh reading: the last is {age} old ({used}).",
+    "limits_changed": "{to}, the measure changed: one full session now uses about {measured} of the week, was about {known}.",
+    "test": "{to}, a test. Nothing to do."
+  }
+}
