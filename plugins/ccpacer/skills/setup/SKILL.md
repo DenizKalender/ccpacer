@@ -68,7 +68,7 @@ Run `S voice template` for the keys. Write `~/.config/ccpacer/voices/<short-name
 Show exactly what will happen, as a short list:
 - Save settings to `~/.config/ccpacer/config.json` (show the values).
 - Copy the script to `~/.local/share/ccpacer/` and add one macOS schedule file, `~/Library/LaunchAgents/local.ccpacer.check.plist`, running at the check times.
-- Status line (always, it is the data source): add `"statusLine": {"type": "command", "command": "/usr/bin/python3 ~/.local/share/ccpacer/ccpacer.py statusline"}` to `~/.claude/settings.json`. If a `statusLine` already exists, save its command as `statusline_command` (its output stays in front) and show the before and after. Back the file up first and change nothing else in it.
+- Status line (always, it is the data source): add `"statusLine": {"type": "command", "command": "/usr/bin/python3 ~/.local/share/ccpacer/ccpacer.py statusline", "refreshInterval": 30}` (`refreshInterval` keeps the time left ticking while Claude is idle) to `~/.claude/settings.json`. If a `statusLine` already exists, save its command as `statusline_command` (its output stays in front) and show the before and after. Back the file up first and change nothing else in it.
 - Menu bar (if chosen): builds `~/Applications/ccpacer.app` from the plugin's Swift source (needs `xcode-select --install` if `swiftc` is missing) and starts it at login with `~/Library/LaunchAgents/local.ccpacer.app.plist`. macOS asks once to allow its banners.
 - Nothing leaves the computer.
 - Undo any time: `S uninstall` (add `--purge` to delete settings and history too).

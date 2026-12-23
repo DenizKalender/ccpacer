@@ -84,7 +84,7 @@ struct Header: View {
             }
         }
         .padding(.horizontal, 14).padding(.vertical, 6)
-        .frame(width: 330, alignment: .leading)
+        .frame(width: 350, alignment: .leading)
     }
 }
 
@@ -117,7 +117,7 @@ final class Bar: NSObject, NSMenuDelegate, UNUserNotificationCenterDelegate {
             self, andSelector: #selector(openURL(_:reply:)),
             forEventClass: AEEventClass(kInternetEventClass), andEventID: AEEventID(kAEGetURL))
         refresh()
-        Timer.scheduledTimer(withTimeInterval: 30, repeats: true) { [weak self] _ in self?.refresh() }
+        Timer.scheduledTimer(withTimeInterval: 10, repeats: true) { [weak self] _ in self?.refresh() }
     }
 
     @objc func openURL(_ event: NSAppleEventDescriptor, reply: NSAppleEventDescriptor) {

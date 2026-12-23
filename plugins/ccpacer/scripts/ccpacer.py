@@ -422,7 +422,8 @@ def say(cfg, kind, now, p=None, state=None, rng=None, turn=None, **kw):
     who = t["address"].format(name=cfg.get("name", "") if named else "").strip()
     v = dict(kw)
     if p:
-        n = max(1, math.ceil(p["needed"]))
+        # Same count as the hint: whole sessions today on the last day, else budget left (6.1).
+        n = max(1, math.ceil(p["needed"])) if p["hours_left"] < 24 else sessions_left(p)
         v.update(used=fmt_pct(p["used"]), reset=fmt_time(p["reset_ts"], now),
                  left=fmt_span(p["hours_left"]), n_s=plural(n), per_day_s=plural(per_day(p)),
                  lost=fmt_pct(max(0, (p["needed"] - p["possible"]) * p["pct"])))
@@ -766,12 +767,9 @@ def is_behind(r, last):
 
 
 def worth_saving(r, last):
-    """Status line updates are frequent: keep a reading only when it adds something."""
-    if not last:
-        return True
-    changed = any(r[k] != last.get(k) for k in ("seven", "seven_reset", "five", "five_reset"))
-    resets = r["seven_reset"] != last.get("seven_reset") or r["five_reset"] != last.get("five_reset")
-    return resets or (changed and r["t"] - last["t"] >= 60) or r["t"] - last["t"] >= 3600
+    """Keep a reading as soon as it changes. Same numbers are never saved again: the status
+    line also runs on a timer with Claude Code's last data, which would look like a fresh reading."""
+    return not last or any(r[k] != last.get(k) for k in ("seven", "seven_reset", "five", "five_reset"))
 
 
 def short_left(hours):

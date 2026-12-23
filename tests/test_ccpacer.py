@@ -180,10 +180,23 @@ class Voices(unittest.TestCase):
             self.assertNotIn("{", nudger.say(cfg, "test", NOW))
             # Dropdown lines leave the numbers to the bars below them.
             p = nudger.plan(reading(81, 100), NOW, CFG, 10.0)
-            for kind in ("ahead", "good_job", "slipping", "behind", "behind_today", "finished"):
+            for kind in ("ahead", "good_job", "slipping", "behind", "behind_today", "finished", "lost"):
                 text = nudger.say(cfg, "menu_" + kind, NOW, p)
-                self.assertNotIn("%", text, (voice, kind))
+                self.assertNotRegex(text, r"\d", (voice, kind))
                 self.assertNotIn("{", text)
+
+    def test_message_and_hint_give_the_same_sessions_left(self):
+        p = nudger.plan(reading(20, 146), NOW, CFG, 13.3)
+        self.assertEqual(nudger.plural(nudger.sessions_left(p)), "6 sessions")
+        seen = 0
+        for voice in nudger.VOICES:
+            for kind in ("good_job", "menu_good_job", "menu_ahead"):
+                for i in range(12):
+                    text = nudger.say(dict(CFG, voice=voice), kind, NOW, p, state={}, turn=i)
+                    if "{n_s}" in str(nudger.voice_templates(dict(CFG, voice=voice))[kind]):
+                        seen += "6 sessions" in text
+                        self.assertNotIn("7 sessions", text, (voice, kind))
+        self.assertGreater(seen, 0)
 
     def test_today_wording_and_name(self):
         p = nudger.plan(reading(81, 20), NOW, CFG, 10.0)
@@ -300,14 +313,10 @@ class Views(unittest.TestCase):
         finally:
             nudger.READINGS_FILE.unlink(missing_ok=True)
 
-    def test_saving_is_throttled(self):
+    def test_saving_keeps_changes_at_once_and_never_repeats(self):
         last = self.sl(94, 47)
-        same_soon = dict(last, t=last["t"] + 60)
-        changed_soon = dict(last, t=last["t"] + 30, five=48.0)
-        changed_later = dict(last, t=last["t"] + 90, five=48.0)
-        self.assertFalse(nudger.worth_saving(same_soon, last))
-        self.assertFalse(nudger.worth_saving(changed_soon, last))
-        self.assertTrue(nudger.worth_saving(changed_later, last))
+        self.assertTrue(nudger.worth_saving(dict(last, t=last["t"] + 5, five=48.0), last))
+        self.assertFalse(nudger.worth_saving(dict(last, t=last["t"] + 2 * 3600), last))
 
     def test_calibration_survives_dense_readings(self):
         rows = [{"t": i, "five": float(i), "five_reset": 1, "seven": 50 + i / 10, "seven_reset": 2}

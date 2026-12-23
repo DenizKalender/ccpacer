@@ -3,12 +3,12 @@
     "address": "{name}",
     "glyph": "",
     "menu_ahead": "{to}, ahead of pace. You'll use the week up with time to spare.",
-    "menu_good_job": "{to}, on track. About {n_s} left to use it all.",
+    "menu_good_job": "{to}, on track. Keep this pace and you'll use it all.",
     "menu_slipping": "{to}, a bit behind pace. A session soon gets you back on track.",
-    "menu_behind": "{to}, behind pace. About {per_day_s} a day would use it all.",
-    "menu_behind_today": "{to}, last day. {n_s} today would use it all.",
+    "menu_behind": "{to}, behind pace. A bit more each day would use it all.",
+    "menu_behind_today": "{to}, last day. Use what's left today.",
     "menu_finished": "{to}, weekly limit used. Good work.",
-    "menu_lost": "{to}, this week can't be fully used. About {lost} will go unused.",
+    "menu_lost": "{to}, this week can't be fully used. Some of it will go unused.",
     "finished": [
       "{to}, weekly limit used: {used}. Good work. Next reset {reset}.",
       "{to}, you used {used} of this week's limit. Nothing left to spend until {reset}. Well done.",
@@ -73,17 +73,17 @@
       "{to}, the scribes note we trail the schedule. A good session today sets it right."
     ],
     "menu_behind": [
-      "{to}, we fall behind! {per_day_s} a day from now on, or gold will be wasted.",
-      "{to}, the war drums sound: behind pace and time runs short. {per_day_s} a day saves the week.",
-      "{to}, Architect of a Thousand Commits, the treasury is at risk. {per_day_s} a day brings us home.",
-      "{to}, behind pace, my liege, and the spare days are gone. {per_day_s} a day, starting now.",
-      "{to}, rise, legend! We are behind, but {per_day_s} a day still wins the week."
+      "{to}, we fall behind! More work each day from now on, or gold will be wasted.",
+      "{to}, the war drums sound: behind pace and time runs short. A stronger march each day saves the week.",
+      "{to}, Architect of a Thousand Commits, the treasury is at risk. A steady push each day brings us home.",
+      "{to}, behind pace, my liege, and the spare days are gone. Every day counts, starting now.",
+      "{to}, rise, legend! We are behind, but a little more each day still wins the week."
     ],
     "menu_behind_today": [
-      "{to}, last day and gold remains! {n_s} today spends it all.",
-      "{to}, the final battle: {n_s} today or the rest is lost at the refill.",
-      "{to}, sound the horns, the clock runs out! {n_s} today empties the vault.",
-      "{to}, last day and still behind. {n_s} today and victory is thine."
+      "{to}, last day and gold remains! Spend it all today.",
+      "{to}, the final battle: today, or the rest is lost at the refill.",
+      "{to}, sound the horns, the clock runs out! Today we empty the vault.",
+      "{to}, last day and still behind. Ride out today and victory is thine."
     ],
     "menu_finished": [
       "{to}, victory! Every coin is spent. Let the bells ring.",
@@ -92,8 +92,8 @@
       "{to}, Breaker of Bugs, thy conquest is complete. Feast."
     ],
     "menu_lost": [
-      "{to}, grave news: the treasury cannot be spent in full this week. About {lost} will be lost.",
-      "{to}, even legends lose a battle: about {lost} stays in the vault this week. The next campaign awaits."
+      "{to}, grave news: the treasury cannot be spent in full this week. Some gold will be lost.",
+      "{to}, even legends lose a battle: some gold stays in the vault this week. The next campaign awaits."
     ],
     "finished": [
       "{to}, victory! Every coin spent: {used}. Let the bells ring until the treasury refills {reset}.",
@@ -194,11 +194,11 @@
   "coach": {
     "address": "{name}",
     "glyph": "🏅",
-    "menu_good_job": "{to}, nice pace. About {n_s} to go.",
-    "menu_behind": "{to}, time to pick it up: about {per_day_s} a day gets you there.",
-    "menu_behind_today": "{to}, final quarter: {n_s} today and you finish strong.",
+    "menu_good_job": "{to}, nice pace. Keep it up.",
+    "menu_behind": "{to}, time to pick it up: a bit more each day gets you there.",
+    "menu_behind_today": "{to}, final quarter: finish strong today.",
     "menu_finished": "{to}, full week done. Great game.",
-    "menu_lost": "{to}, can't finish this one: about {lost} stays on the table. Next week.",
+    "menu_lost": "{to}, can't finish this one: some stays on the table. Next week.",
     "title": "Your coach",
     "finished": [
       "{to}, that's the week: {used} used. Great work. Recovery until {reset}.",
@@ -241,11 +241,11 @@
   "butler": {
     "address": "{name}",
     "glyph": "🎩",
-    "menu_good_job": "{to}, all in order. About {n_s} remain, if I may.",
-    "menu_behind": "{to}, if I may: about {per_day_s} a day would see the week used in full.",
-    "menu_behind_today": "{to}, the final day, I'm afraid. {n_s} today would see it through.",
+    "menu_good_job": "{to}, all in order, if I may.",
+    "menu_behind": "{to}, if I may: a little more each day would see the week used in full.",
+    "menu_behind_today": "{to}, the final day, I'm afraid. Today would see it through.",
     "menu_finished": "{to}, the week is fully used. Splendidly done.",
-    "menu_lost": "{to}, regrettably about {lost} will go unused this week.",
+    "menu_lost": "{to}, regrettably some of this week will go unused.",
     "title": "Your butler",
     "finished": [
       "{to}, if I may: the week's allowance is used, {used}. Splendidly done. It is renewed {reset}.",
@@ -288,11 +288,11 @@
   "captain": {
     "address": "Captain {name}",
     "glyph": "🚀",
-    "menu_good_job": "{to}, course holding. About {n_s} to go.",
-    "menu_behind": "{to}, we're drifting off course: about {per_day_s} a day to make port in time.",
-    "menu_behind_today": "{to}, final approach: {n_s} today to make port.",
+    "menu_good_job": "{to}, course holding.",
+    "menu_behind": "{to}, we're drifting off course: more each day to make port in time.",
+    "menu_behind_today": "{to}, final approach: make port today.",
     "menu_finished": "{to}, mission complete. Reserves fully used.",
-    "menu_lost": "{to}, we can't make port in full: about {lost} of reserves will go unused.",
+    "menu_lost": "{to}, we can't make port in full: some reserves will go unused.",
     "title": "Ship's log",
     "finished": [
       "{to}, fuel tanks drained: {used} of the week used. Mission complete. Refuel {reset}.",
@@ -335,11 +335,11 @@
   "zen": {
     "address": "{name}",
     "glyph": "🌿",
-    "menu_good_job": "{to}, the stream flows well. About {n_s} remain.",
-    "menu_behind": "{to}, the water is still. About {per_day_s} a day lets it flow.",
-    "menu_behind_today": "{to}, the last day. {n_s} today, and the cup is empty.",
+    "menu_good_job": "{to}, the stream flows well.",
+    "menu_behind": "{to}, the water is still. A little more each day lets it flow.",
+    "menu_behind_today": "{to}, the last day. Today, and the cup is empty.",
     "menu_finished": "{to}, the cup is empty. Rest.",
-    "menu_lost": "{to}, about {lost} will return to the river unused. Let it go.",
+    "menu_lost": "{to}, some will return to the river unused. Let it go.",
     "title": "Zen",
     "finished": [
       "{to}, the week is fully used: {used}. Rest now. It returns {reset}.",

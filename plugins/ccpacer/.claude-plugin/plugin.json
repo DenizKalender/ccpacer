@@ -1,7 +1,7 @@
 {
   "name": "ccpacer",
   "description": "Use your weekly Claude limit before it resets: reminders when you fall behind, a nod when you're on pace. Local, small, no dependencies.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "Deniz Kalender"
   },
